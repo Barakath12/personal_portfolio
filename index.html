@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+    /* Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+        scroll-snap-type: y mandatory;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        background-color: black;
+        background-image:
+            radial-gradient(circle at 25% 25%, rgba(138, 43, 226, 0.15), transparent 50%),
+            radial-gradient(circle at 75% 75%, rgba(0, 191, 255, 0.15), transparent 50%);
+        background-size: cover;
+        background-repeat: no-repeat;
+        overflow-x: hidden;
+    }
+
+    /* Navbar */
+    header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.6);
+        backdrop-filter: blur(8px);
+        z-index: 1000;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1100px;
+        margin: auto;
+        padding: 1rem 20px;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        background: linear-gradient(90deg, violet, cyan);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+        color: violet;
+    }
+
+    /* Section styling */
+    section {
+        min-height: 100vh;
+        scroll-snap-align: start;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 6rem 20px 2rem;
+        text-align: center;
+    }
+
+    section h2 {
+        font-size: 2.2rem;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, violet, cyan);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    section p {
+        max-width: 800px;
+        line-height: 1.6;
+        color: rgba(255,255,255,0.85);
+    }
+
+    /* Hero Section */
+    .hero h2 {
+        font-size: 2.8rem;
+    }
+
+    .hero span {
+        background: linear-gradient(90deg, violet, cyan);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    /* Skills */
+    .skills-container {
+        display: flex;
+        justify-content: center;
+        gap: 4rem;
+        flex-wrap: wrap;
+        margin-top: 2rem;
+    }
+
+    .skill-category h3 {
+        font-size: 1.6rem;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, violet, cyan);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .skill-category ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .skill-category li {
+        font-size: 1.1rem;
+        color: white;
+        margin: 0.5rem 0;
+    }
+
+    /* Experience Items */
+    .experience-item {
+        background: rgba(255,255,255,0.05);
+        padding: 1.5rem;
+        border-radius: 10px;
+        margin: 1rem 0;
+        max-width: 600px;
+        transition: transform 0.3s ease, background 0.3s ease;
+        backdrop-filter: blur(5px);
+    }
+
+    .experience-item:hover {
+        transform: translateY(-5px);
+        background: rgba(255,255,255,0.1);
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.9rem;
+        background: rgba(255, 255, 255, 0.05);
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1 class="logo">My Portfolio</h1>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="hero" class="hero">
+    <h2>Hello, I'm <span>Barakath Fathima</span></h2>
+    <p>A passionate developer aiming to build experiences that are both functional and visually engaging.</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I'm a passionate developer with a love for creating innovative solutions and a 3rd year B.tech AI&DS student at Arunachala College of Engineering for Women.</p>
+    <p>
+            I enjoy bringing ideas to life with clean, creative, and functional designs. 
+            With a penchant for innovation, I stand out as a unique and forward-thinking individual. 
+            Additionally, my versatility extends to being a web developer, flutter developer, web designer, 
+            AR/VR intern, and I'm constantly learning new technologies to improve my craft. 
+            This multifaceted skill set defines me as a dynamic professional capable of excelling across 
+            diverse domains. This amalgamation of qualities positions me as an influential force in both 
+            professional and personal spheres.
+     </p>
+
+    <p>
+            I am constantly seeking to expand my knowledge and skills, embracing new challenges and opportunities for growth. My goal is to make a positive impact through my work, whether it's by developing user-friendly applications or contributing to innovative projects.
+    </p>  
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="skill-category">
+            <h3>Hard Skills</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>HTML, CSS, JavaScript</li>
+                <li>AR/VR Development</li>
+                <li>Web Designing</li>
+                <li>Flutter</li>
+            </ul>
+        </div>
+        <div class="skill-category">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Problem Solving</li>
+                <li>Team Collaboration</li>
+                <li>Time Management</li>
+                <li>Adaptability</li>
+                <li>Creativity</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="experience-item">
+        <h3>Web Developer Intern</h3>
+        <p>Created responsive and dynamic websites with modern design principles using HTML, CSS, and JavaScript and gained hands-on experience in front-end development through a internship at Hex Softwares.</p>
+    </div>
+    <div class="experience-item">
+        <h3>AR/VR Intern</h3>
+        <p>Worked on immersive augmented and virtual reality projects, focusing on user interaction and 3D modeling.</p>
+    </div>
+    <div class="experience-item">
+        <h3>Business Development Specialist</h3>
+        <p>Gained hands-on experience in business development through a summer internship program at Younity community and received several certifications for my excellent performance.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email:  <a href="mailto:sbarakathfathima@gmail.com" style="background: linear-gradient(90deg, violet, rgb(192, 255, 240)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: bold;">sbarakathfathima@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/barakath-fathima" style="background: linear-gradient(90deg, rgb(192, 255, 240), violet); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: bold;">My LinkedIn</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Barakath Fathima | Arunachala College of Engineering for Women</p>
+</footer>
+
+</body>
+</html>
